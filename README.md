@@ -8,7 +8,7 @@ I build responsive, maintainable web applications with React and TypeScript, wit
 
 | Project | Engineering focus |
 | --- | --- |
-| [Shake Tracker](https://github.com/bugracinbat/shake-tracker) | Geospatial UI, typed data and filters, Playwright and Lighthouse CI configuration |
+| [MarketPulse](https://github.com/bugracinbat/marketpulse) | React/TypeScript auction console, TanStack Query, real SSE, watchlist, regression tests and CI |\n| [Shake Tracker](https://github.com/bugracinbat/shake-tracker) | Geospatial UI, typed data and filters, Playwright and Lighthouse CI configuration |
 | [WealthWave](https://github.com/bugracinbat/financial-dashboard) | Route-level code splitting, accessible interaction patterns and financial dashboard UX |
 | [Thought Dump](https://github.com/bugracinbat/thought-dump) | React/TypeScript frontend, Express API and Prisma data model |
 | [Streaming Analytics Dashboard](https://github.com/bugracinbat/react-flink-dashboard) | React visualization, Socket.IO and a local Flink/Kafka architecture prototype |
